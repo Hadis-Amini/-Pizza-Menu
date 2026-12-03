@@ -41,3 +41,10 @@ npm start
 
 Built while following Jonas Schmedtmann's React course.
 
+##  Screenshots
+
+
+<img width="1916" height="909" alt="Screenshot (6)" src="https://github.com/user-attachments/assets/f2062756-5bd7-4371-baf1-126ba1a36332" />
+
+
+
